@@ -10,4 +10,9 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\FutebolStats.Application\FutebolStats.Application.csproj" />
+    <ProjectReference Include="..\FutebolStats.Infrastructure\FutebolStats.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

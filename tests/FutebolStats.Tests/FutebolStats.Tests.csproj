@@ -18,4 +18,11 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\FutebolStats.Domain\FutebolStats.Domain.csproj" />
+    <ProjectReference Include="..\..\src\FutebolStats.Application\FutebolStats.Application.csproj" />
+    <ProjectReference Include="..\..\src\FutebolStats.Infrastructure\FutebolStats.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\FutebolStats.API\FutebolStats.API.csproj" />
+  </ItemGroup>
+
 </Project>
