@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FutebolStats.API/FutebolStats.API.csproj" />
+    <Project Path="src/FutebolStats.Application/FutebolStats.Application.csproj" />
+    <Project Path="src/FutebolStats.Domain/FutebolStats.Domain.csproj" />
+    <Project Path="src/FutebolStats.Infrastructure/FutebolStats.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FutebolStats.Tests/FutebolStats.Tests.csproj" />
+  </Folder>
+</Solution>
